@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f8fbfd" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e0e10" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="robots" content="index, follow" />
+    <meta name="description" content="Daniele Azevedo Beauty Studio em Timon, MA. Make, Hair, Mani e Pedi, Hidratação, Design de sobrancelha e Spa. Agende seu horário pelo WhatsApp." />
+    <!-- Open Graph / compartilhamento -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Daniele Azevedo Beauty Studio" />
+    <meta property="og:title" content="Daniele Azevedo Beauty Studio — Make, Hair e Unhas em Timon, MA" />
+    <meta property="og:description" content="Daniele Azevedo Beauty Studio em Timon, MA. Make, Hair, Mani e Pedi, Hidratação, Design de sobrancelha e Spa. Agende seu horário pelo WhatsApp." />
+    <meta property="og:image" content="assets/01-penteado.jpg" />
+    <meta property="og:image:alt" content="Penteado feito no Daniele Azevedo Beauty Studio" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Daniele Azevedo Beauty Studio — Make, Hair e Unhas em Timon, MA" />
+    <meta name="twitter:description" content="Daniele Azevedo Beauty Studio em Timon, MA. Make, Hair, Mani e Pedi, Hidratação, Design de sobrancelha e Spa. Agende seu horário pelo WhatsApp." />
+    <meta name="twitter:image" content="assets/01-penteado.jpg" />
+    <link rel="icon" href="data:," />
+    <title>Daniele Azevedo Beauty Studio — Make, Hair e Unhas em Timon, MA | Vitrine DEMO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BeautySalon",
+        "name": "Daniele Azevedo Beauty Studio",
+        "description": "Daniele Azevedo Beauty Studio em Timon, MA. Make, Hair, Mani e Pedi, Hidratação, Design de sobrancelha e Spa. Agende seu horário pelo WhatsApp.",
+        "image": "assets/01-penteado.jpg",
+        "telephone": "+55 99 98416-9420",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua 05, Q-5, C-1, Bairro Mutirão",
+          "addressLocality": "Timon",
+          "addressRegion": "MA",
+          "addressCountry": "BR"
+        },
+        "hasMap": "https://maps.app.goo.gl/NKVCcy8mPgXVbs9u8?g_st=ipc",
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "sameAs": ["https://www.instagram.com/danieleazevedobeautystudio"]
+      }
+    </script>
+    <style>
+      :root, :root[data-theme="light"] {
+        color-scheme: light;
+        --bg: #f8fbfd;
+        --surface: #ffffff;
+        --surface-soft: #eaf2f7;
+        --ink: #2f3e49;
+        /* Escurecido de #6d7f8d para #5c6f7d: contraste AA (>= 4.5:1) no texto secundário */
+        --ink-soft: #5c6f7d;
+        --wine: #8a3549;
+        --wine-deep: #6f2a3c;
+        --steel: #8aa3b5;
+        --line: #e3edf2;
+        --line-strong: #cfdde6;
+        --wa: #1faa55;
+        --wa-deep: #157a3d;
+        --demo-bg: #e6eff5;
+        --demo-ink: #2f3e49;
+        --footer-bg: #eaf2f7;
+        --shadow: 0 1px 3px rgba(47, 62, 73, 0.04);
+        --radius: 12px;
+      }
+      :root[data-theme="dark"] {
+        color-scheme: dark;
+        --bg: #0e0e10;
+        --surface: #1a1a1d;
+        --surface-soft: #26262a;
+        --ink: #f5f2ef;
+        --ink-soft: #b6b0aa;
+        --wine: #e39aaf;
+        --wine-deep: #d98a9c;
+        --steel: #a3bccf;
+        --line: #2c2c30;
+        --line-strong: #3d3d42;
+        --wa: #25c05e;
+        --wa-deep: #1faa55;
+        --demo-bg: #000000;
+        --demo-ink: #f5f2ef;
+        --footer-bg: #000000;
+        --shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+      }
+      * { box-sizing: border-box; }
+      [hidden] { display: none !important; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: "Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.5;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+        transition: background 0.25s ease, color 0.25s ease;
+      }
+      img { display: block; max-width: 100%; }
+      a { color: inherit; }
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+      :focus-visible { outline: 2px solid var(--wine); outline-offset: 2px; }
+
+      /* Acessibilidade: utilitários */
+      .visually-hidden {
+        position: absolute; width: 1px; height: 1px;
+        margin: -1px; padding: 0; border: 0;
+        overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%);
+        white-space: nowrap;
+      }
+      .skip-link {
+        position: absolute; left: 16px; top: -60px; z-index: 60;
+        background: var(--surface); color: var(--ink);
+        border: 1px solid var(--line-strong); border-radius: 999px;
+        padding: 10px 18px; font-weight: 600; font-size: 0.95rem;
+        text-decoration: none; transition: top 0.15s ease;
+      }
+      .skip-link:focus-visible { top: 10px; }
+
+      /* Faixa de demonstração */
+      .demo-bar {
+        background: var(--demo-bg);
+        color: var(--demo-ink);
+        border-bottom: 1px solid var(--line);
+        text-align: center;
+        padding: 8px 16px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+      }
+      .demo-bar span { letter-spacing: 0.03em; text-transform: none; font-weight: 400; color: var(--ink-soft); margin-left: 8px; }
+
+      /* Troca de versão: branca / preta */
+      .theme-bar {
+        background: var(--surface);
+        border-bottom: 1px solid var(--line);
+        padding: 10px 16px;
+        display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap;
+      }
+      .theme-bar-label { font-size: 0.9rem; font-weight: 600; color: var(--ink-soft); }
+      .theme-switch {
+        display: inline-flex; align-items: center; gap: 4px;
+        background: var(--surface-soft); border: 1px solid var(--line);
+        border-radius: 999px; padding: 4px;
+      }
+      .theme-btn {
+        display: inline-flex; align-items: center; gap: 8px;
+        border: 0; background: transparent; cursor: pointer;
+        font-family: inherit; font-size: 0.95rem; font-weight: 600;
+        color: var(--ink-soft); padding: 9px 18px; border-radius: 999px;
+        min-height: 40px; transition: background 0.15s ease, color 0.15s ease;
+      }
+      .theme-btn .swatch { width: 14px; height: 14px; border-radius: 50%; flex: none; border: 1px solid var(--line-strong); }
+      .theme-btn .swatch-white { background: #ffffff; }
+      .theme-btn .swatch-black { background: #111111; }
+      .theme-btn[data-set-theme="light"][aria-pressed="true"] { background: #ffffff; color: #1a1a1a; box-shadow: 0 1px 4px rgba(0,0,0,0.18); }
+      .theme-btn[data-set-theme="dark"][aria-pressed="true"] { background: #111111; color: #ffffff; box-shadow: 0 1px 4px rgba(0,0,0,0.35); }
+
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+
+      /* Cabeçalho fixo com busca (padrão marketplace) */
+      .site-head {
+        position: sticky; top: 0; z-index: 30;
+        background: var(--surface);
+        border-bottom: 1px solid var(--line);
+      }
+      .site-head-in {
+        display: flex; align-items: center; gap: 14px;
+        padding-top: 12px; padding-bottom: 12px;
+      }
+      .brand { flex: none; min-width: 0; }
+      .brand-name {
+        font-family: "Playfair Display", Georgia, serif;
+        font-size: 1.18rem; font-weight: 700; line-height: 1.15;
+        white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+      }
+      .brand-name em { font-style: italic; color: var(--wine); font-weight: 600; }
+      .brand-city { font-size: 0.82rem; color: var(--ink-soft); display: flex; align-items: center; gap: 4px; }
+      .search {
+        flex: 1 1 auto; min-width: 0;
+        display: flex; align-items: center; gap: 8px;
+        background: var(--surface-soft);
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 0 16px;
+        color: var(--ink-soft);
+      }
+      .search:focus-within { border-color: var(--steel); color: var(--ink); }
+      .search svg { flex: none; }
+      .search input {
+        flex: 1 1 auto; min-width: 0;
+        border: 0; background: transparent; outline: none;
+        font-family: inherit; font-size: 1rem; color: var(--ink);
+        min-height: 44px;
+      }
+      .search input::placeholder { color: var(--ink-soft); }
+      .head-wa {
+        flex: none;
+        display: inline-flex; align-items: center; gap: 8px;
+        background: var(--wa); color: #fff;
+        font-weight: 600; font-size: 0.95rem;
+        padding: 10px 18px; border-radius: 999px;
+        text-decoration: none; min-height: 44px;
+      }
+      .head-wa:hover { background: var(--wa-deep); }
+
+      /* Faixa de atalhos */
+      .quick-nav { border-bottom: 1px solid var(--line); background: var(--surface); }
+      .quick-nav-in { display: flex; gap: 8px; flex-wrap: wrap; padding-top: 10px; padding-bottom: 10px; }
+      .chip {
+        display: inline-flex; align-items: center; gap: 6px;
+        border: 1px solid var(--line-strong); border-radius: 999px;
+        padding: 7px 14px; font-size: 0.9rem; font-weight: 500;
+        text-decoration: none; color: var(--ink); background: var(--surface);
+        min-height: 36px;
+      }
+      .chip:hover { background: var(--surface-soft); }
+      .chip svg { color: var(--wine); flex: none; }
+
+      /* Banner */
+      .banner {
+        margin-top: 18px;
+        border-radius: var(--radius);
+        overflow: hidden;
+        position: relative;
+        box-shadow: var(--shadow);
+      }
+      .banner img { width: 100%; height: clamp(230px, 38vw, 360px); object-fit: cover; }
+      .banner-overlay {
+        position: absolute; inset: 0;
+        background: linear-gradient(90deg, rgba(14, 20, 25, 0.62) 0%, rgba(14, 20, 25, 0.28) 55%, rgba(14, 20, 25, 0) 100%);
+        display: flex; flex-direction: column; justify-content: center;
+        padding: 22px clamp(18px, 4vw, 40px);
+        color: #ffffff;
+      }
+      .banner-overlay h1 {
+        font-family: "Playfair Display", Georgia, serif;
+        font-weight: 600; margin: 0 0 6px;
+        font-size: clamp(1.7rem, 5.4vw, 2.7rem); line-height: 1.12; max-width: 16ch;
+      }
+      .banner-overlay h1 em { font-style: italic; }
+      .banner-overlay p { margin: 0 0 16px; font-size: clamp(0.95rem, 2.6vw, 1.08rem); max-width: 38ch; color: rgba(255,255,255,0.92); }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+        min-height: 48px; padding: 11px 22px;
+        border-radius: 999px; border: 0; cursor: pointer;
+        font-family: inherit; font-size: 1rem; font-weight: 600;
+        text-decoration: none; transition: transform 0.15s ease, background 0.15s ease;
+        align-self: flex-start;
+      }
+      .btn:active { transform: scale(0.98); }
+      .btn-wa { background: var(--wa); color: #fff; }
+      .btn-wa:hover { background: var(--wa-deep); }
+
+      /* Seções */
+      section { padding: 34px 0 4px; scroll-margin-top: 84px; }
+      .sec-head {
+        display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+        margin-bottom: 14px;
+      }
+      .sec-head h2 { font-size: 1.3rem; font-weight: 600; margin: 0; }
+      .sec-head .sec-note { font-size: 0.9rem; color: var(--ink-soft); white-space: nowrap; }
+
+      /* Serviços: grade de cards uniforme */
+      .services { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .service {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        overflow: hidden;
+        display: flex; flex-direction: column;
+        box-shadow: var(--shadow);
+      }
+      .service img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+      .service-body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 3px; flex: 1; }
+      .service h3 { font-size: 1.05rem; font-weight: 600; margin: 0; line-height: 1.3; }
+      .service .price { color: var(--wine); font-weight: 500; font-size: 0.92rem; }
+      .service .btn { margin-top: 10px; min-height: 44px; padding: 10px 16px; font-size: 0.95rem; align-self: stretch; }
+      .service-body .spacer { flex: 1; }
+      .no-results {
+        display: none;
+        border: 1px dashed var(--line-strong); border-radius: var(--radius);
+        padding: 22px; text-align: center; color: var(--ink-soft); font-size: 0.97rem;
+      }
+      .no-results.show { display: block; }
+
+      /* Chips de categoria (filtram os serviços) */
+      .cat-chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+      .cat-chip {
+        border: 1px solid var(--line-strong); border-radius: 999px;
+        padding: 7px 14px; font-family: inherit; font-size: 0.9rem; font-weight: 600;
+        color: var(--ink); background: var(--surface); cursor: pointer; min-height: 36px;
+      }
+      .cat-chip:hover { background: var(--surface-soft); }
+      .cat-chip[aria-pressed="true"] { background: var(--wine); border-color: var(--wine); color: #ffffff; }
+
+      /* Galeria: grade uniforme */
+      .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .gallery figure {
+        margin: 0; border-radius: var(--radius); overflow: hidden;
+        background: var(--surface); border: 1px solid var(--line);
+        box-shadow: var(--shadow);
+      }
+      .gallery img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+      .gallery figcaption { padding: 9px 12px; font-size: 0.9rem; font-weight: 500; }
+
+      /* Informações compactas */
+      .info-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .info-item {
+        background: var(--surface); border: 1px solid var(--line);
+        border-radius: var(--radius); padding: 14px 16px;
+        display: flex; gap: 12px; align-items: flex-start;
+        box-shadow: var(--shadow);
+      }
+      .info-item .icon {
+        flex: none; width: 38px; height: 38px; border-radius: 10px;
+        background: var(--surface-soft); color: var(--wine);
+        display: flex; align-items: center; justify-content: center;
+      }
+      .info-item h3 { margin: 0 0 2px; font-size: 0.98rem; font-weight: 600; }
+      .info-item p { margin: 0; color: var(--ink-soft); font-size: 0.92rem; }
+      .info-item a { color: var(--wine); font-weight: 600; text-decoration: none; }
+      .info-item a:hover { text-decoration: underline; }
+
+      footer {
+        margin-top: 40px;
+        border-top: 1px solid var(--line);
+        background: var(--footer-bg);
+        color: var(--ink);
+        padding: 22px 0 calc(22px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        text-align: center;
+      }
+      footer .foot-name { font-family: "Playfair Display", Georgia, serif; font-size: 1.2rem; margin: 0 0 4px; }
+      footer p { margin: 3px 0; font-size: 0.9rem; color: var(--ink-soft); }
+      footer a { color: var(--wine); font-weight: 600; text-decoration: none; }
+      footer a:hover { text-decoration: underline; }
+
+      /* Botão flutuante de WhatsApp */
+      .wa-float {
+        position: fixed; right: 16px; z-index: 40;
+        bottom: calc(16px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        width: 58px; height: 58px; border-radius: 50%;
+        background: var(--wa); color: #fff;
+        display: flex; align-items: center; justify-content: center;
+        box-shadow: 0 8px 22px rgba(21, 122, 61, 0.4);
+        text-decoration: none;
+      }
+      .wa-float:active { transform: scale(0.96); }
+
+      @media (max-width: 560px) {
+        .brand-city { display: none; }
+        .brand-name { font-size: 1.02rem; white-space: normal; }
+        .head-wa span { display: none; }
+        .head-wa { padding: 10px 12px; }
+        .info-list { grid-template-columns: 1fr; }
+      }
+      @media (min-width: 720px) {
+        .services { grid-template-columns: repeat(3, 1fr); }
+        .gallery { grid-template-columns: repeat(4, 1fr); }
+        .info-list { grid-template-columns: repeat(4, 1fr); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .btn, .wa-float, .theme-btn, .skip-link, body { transition: none; }
+      }
+    </style>
+    <noscript>
+      <style>
+        /* Sem JavaScript, os filtros não funcionam: esconde só os controles mortos. */
+        .cat-chips, .search { display: none; }
+      </style>
+    </noscript>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <div class="demo-bar">
+      Demonstração<span>Vitrine de exemplo feita para o studio conhecer o formato</span>
+    </div>
+
+    <div class="theme-bar">
+      <span class="theme-bar-label" id="theme-label">Ver versão:</span>
+      <div class="theme-switch" role="group" aria-labelledby="theme-label">
+        <button type="button" class="theme-btn" data-set-theme="light" aria-pressed="true">
+          <span class="swatch swatch-white" aria-hidden="true"></span> Branca
+        </button>
+        <button type="button" class="theme-btn" data-set-theme="dark" aria-pressed="false">
+          <span class="swatch swatch-black" aria-hidden="true"></span> Preta
+        </button>
+      </div>
+    </div>
+
+    <header class="site-head">
+      <div class="wrap site-head-in">
+        <div class="brand">
+          <div class="brand-name">Daniele Azevedo <em>Beauty Studio</em></div>
+          <div class="brand-city">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Timon, MA
+          </div>
+        </div>
+        <form class="search" role="search" id="search-form">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <label class="visually-hidden" for="service-search">Buscar serviço</label>
+          <input type="search" id="service-search" placeholder="Buscar serviço" autocomplete="off" enterkeyhint="search" />
+        </form>
+        <a class="head-wa" href="https://wa.me/5599984169420?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20no%20Daniele%20Azevedo%20Beauty%20Studio." target="_blank" rel="noopener noreferrer" aria-label="Agendar pelo WhatsApp">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+          <span>Agendar</span>
+        </a>
+      </div>
+    </header>
+
+    <nav class="quick-nav" aria-label="Atalhos da vitrine">
+      <div class="wrap quick-nav-in">
+        <a class="chip" href="#servicos">Serviços</a>
+        <a class="chip" href="#trabalhos">Trabalhos</a>
+        <a class="chip" href="#informacoes">Informações</a>
+        <a class="chip" href="#informacoes">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          Ter a Sáb · 08h às 18h
+        </a>
+        <a class="chip" href="https://www.instagram.com/danieleazevedobeautystudio" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </nav>
+
+    <div class="wrap">
+      <div class="banner">
+        <img src="assets/01-penteado.jpg" width="1096" height="1200" fetchpriority="high" decoding="async" alt="Penteado feito no Daniele Azevedo Beauty Studio" />
+        <div class="banner-overlay">
+          <h1>Beleza completa em <em>um só lugar</em></h1>
+          <p>Make, Hair, Mani e Pedi. Hidratação, Design, Spa. Só com horário agendado.</p>
+          <a class="btn btn-wa" href="https://wa.me/5599984169420?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20no%20Daniele%20Azevedo%20Beauty%20Studio." target="_blank" rel="noopener noreferrer">Agendar pelo WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+    <main class="wrap" id="conteudo" tabindex="-1">
+      <section id="servicos" aria-labelledby="titulo-servicos">
+        <div class="sec-head">
+          <h2 id="titulo-servicos">Serviços</h2>
+          <span class="sec-note">6 serviços</span>
+        </div>
+        <div class="cat-chips" role="group" aria-label="Filtrar serviços por categoria">
+          <button type="button" class="cat-chip" data-filter="todos" aria-pressed="true">Todos</button>
+          <button type="button" class="cat-chip" data-filter="cabelo" aria-pressed="false">Cabelo</button>
+          <button type="button" class="cat-chip" data-filter="unhas" aria-pressed="false">Unhas</button>
+          <button type="button" class="cat-chip" data-filter="maquiagem" aria-pressed="false">Maquiagem</button>
+          <button type="button" class="cat-chip" data-filter="sobrancelha" aria-pressed="false">Sobrancelha</button>
+          <button type="button" class="cat-chip" data-filter="hidratacao" aria-pressed="false">Hidratação</button>
+          <button type="button" class="cat-chip" data-filter="spa" aria-pressed="false">Spa</button>
+        </div>
+        <div class="services" id="services-grid">
+          <article class="service" data-name="make maquiagem" data-category="maquiagem">
+            <img src="assets/03-foto.jpg" width="828" height="1104" loading="lazy" decoding="async" alt="Maquiagem feita no studio" />
+            <div class="service-body">
+              <h3>Make</h3>
+              <span class="price">Consultar valor</span>
+              <span class="spacer"></span>
+              <a class="btn btn-wa" href="https://wa.me/5599984169420?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20para%20Make.%20Pode%20me%20passar%20o%20valor%20e%20os%20hor%C3%A1rios%20dispon%C3%ADveis%3F" target="_blank" rel="noopener noreferrer" aria-label="Agendar Make">Agendar</a>
+            </div>
+          </article>
+          <article class="service" data-name="hair cabelo penteado" data-category="cabelo">
+            <img src="assets/01-penteado.jpg" width="1096" height="1200" loading="lazy" decoding="async" alt="Penteado com rabo de cavalo e cachos" />
+            <div class="service-body">
+              <h3>Hair</h3>
+              <span class="price">Consultar valor</span>
+              <span class="spacer"></span>
+              <a class="btn btn-wa" href="https://wa.me/5599984169420?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20para%20Hair.%20Pode%20me%20passar%20o%20valor%20e%20os%20hor%C3%A1rios%20dispon%C3%ADveis%3F" target="_blank" rel="noopener noreferrer" aria-label="Agendar Hair">Agendar</a>
+            </div>
+          </article>
+          <article class="service" data-name="mani pedi manicure pedicure unhas" data-category="unhas">
+            <img src="assets/04-unhas-nude.jpg" width="1189" height="1200" loading="lazy" decoding="async" alt="Unhas em tom nude" />
+            <div class="service-body">
+              <h3>Mani e Pedi</h3>
+              <span class="price">Consultar valor</span>
+              <span class="spacer"></span>
+              <a class="btn btn-wa" href="https://wa.me/5599984169420?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20para%20Mani%20e%20Pedi.%20Pode%20me%20passar%20o%20valor%20e%20os%20hor%C3%A1rios%20dispon%C3%ADveis%3F" target="_blank" rel="noopener noreferrer" aria-label="Agendar Mani e Pedi">Agendar</a>
+            </div>
+          </article>
+          <article class="service" data-name="hidratacao cabelo tratamento" data-category="hidratacao">
+            <img src="assets/07-loiro.jpg" width="1077" height="1200" loading="lazy" decoding="async" alt="Cabelo loiro tratado no studio" />
+            <div class="service-body">
+              <h3>Hidratação</h3>
+              <span class="price">Consultar valor</span>
+              <span class="spacer"></span>
+              <a class="btn btn-wa" href="https://wa.me/5599984169420?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20para%20Hidrata%C3%A7%C3%A3o.%20Pode%20me%20passar%20o%20valor%20e%20os%20hor%C3%A1rios%20dispon%C3%ADveis%3F" target="_blank" rel="noopener noreferrer" aria-label="Agendar Hidratação">Agendar</a>
+            </div>
+          </article>
+          <article class="service" data-name="design sobrancelha henna" data-category="sobrancelha">
+            <img src="assets/06-design-henna.jpg" width="1033" height="1200" loading="lazy" decoding="async" alt="Design de sobrancelha com henna" />
+            <div class="service-body">
+              <h3>Design de sobrancelha</h3>
+              <span class="price">Consultar valor</span>
+              <span class="spacer"></span>
+              <a class="btn btn-wa" href="https://wa.me/5599984169420?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20para%20Design%20de%20sobrancelha.%20Pode%20me%20passar%20o%20valor%20e%20os%20hor%C3%A1rios%20dispon%C3%ADveis%3F" target="_blank" rel="noopener noreferrer" aria-label="Agendar Design de sobrancelha">Agendar</a>
+            </div>
+          </article>
+          <article class="service" data-name="spa relaxamento bem-estar" data-category="spa">
+            <img src="assets/05-semana-do-cliente.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="Campanha Semana do Cliente do studio" />
+            <div class="service-body">
+              <h3>Spa</h3>
+              <span class="price">Consultar valor</span>
+              <span class="spacer"></span>
+              <a class="btn btn-wa" href="https://wa.me/5599984169420?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20para%20Spa.%20Pode%20me%20passar%20o%20valor%20e%20os%20hor%C3%A1rios%20dispon%C3%ADveis%3F" target="_blank" rel="noopener noreferrer" aria-label="Agendar Spa">Agendar</a>
+            </div>
+          </article>
+        </div>
+        <p class="no-results" id="no-results" role="status">Nenhum serviço encontrado para essa busca.</p>
+        <p class="visually-hidden" id="results-status" role="status" aria-live="polite"></p>
+      </section>
+
+      <section id="trabalhos" aria-labelledby="titulo-trabalhos">
+        <div class="sec-head">
+          <h2 id="titulo-trabalhos">Trabalhos do studio</h2>
+          <span class="sec-note">Fotos do Instagram</span>
+        </div>
+        <div class="gallery">
+          <figure>
+            <img src="assets/01-penteado.jpg" width="1096" height="1200" loading="lazy" decoding="async" alt="Penteado com rabo de cavalo e cachos" />
+            <figcaption>Penteado</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/07-loiro.jpg" width="1077" height="1200" loading="lazy" decoding="async" alt="Cabelo loiro feito no studio" />
+            <figcaption>Loiro</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/04-unhas-nude.jpg" width="1189" height="1200" loading="lazy" decoding="async" alt="Unhas em tom nude" />
+            <figcaption>Unhas nude</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/06-design-henna.jpg" width="1033" height="1200" loading="lazy" decoding="async" alt="Design de sobrancelha com henna" />
+            <figcaption>Design com henna</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/03-foto.jpg" width="828" height="1104" loading="lazy" decoding="async" alt="Trabalho feito no studio" />
+            <figcaption>Trabalho do studio</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="informacoes" aria-labelledby="titulo-informacoes">
+        <div class="sec-head">
+          <h2 id="titulo-informacoes">Informações</h2>
+        </div>
+        <div class="info-list">
+          <div class="info-item">
+            <div class="icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div>
+              <h3>Horário</h3>
+              <p>Terça a sábado, das 08:00 às 18:00. Só com horário agendado.</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <h3>Onde fica</h3>
+              <p>Rua 05, Q-5, C-1, Bairro Mutirão, Timon, MA.<br /><a href="https://maps.app.goo.gl/NKVCcy8mPgXVbs9u8?g_st=ipc" target="_blank" rel="noopener noreferrer">Ver no Google Maps</a></p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <h3>WhatsApp</h3>
+              <p><a href="https://wa.me/5599984169420?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20no%20Daniele%20Azevedo%20Beauty%20Studio." target="_blank" rel="noopener noreferrer">(99) 98416-9420</a></p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+            </div>
+            <div>
+              <h3>Instagram</h3>
+              <p><a href="https://www.instagram.com/danieleazevedobeautystudio" target="_blank" rel="noopener noreferrer">@danieleazevedobeautystudio</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <p class="foot-name">Daniele Azevedo Beauty Studio</p>
+        <p>Rua 05, Q-5, C-1, Mutirão, Timon, MA · Terça a sábado, das 08:00 às 18:00 · <a href="https://wa.me/5599984169420" target="_blank" rel="noopener noreferrer">(99) 98416-9420</a></p>
+        <p>Vitrine em demonstração.</p>
+      </div>
+    </footer>
+
+    <a class="wa-float" href="https://wa.me/5599984169420?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20no%20Daniele%20Azevedo%20Beauty%20Studio." target="_blank" rel="noopener noreferrer" aria-label="Agendar pelo WhatsApp">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+    </a>
+
+    <script>
+      (function () {
+        "use strict";
+
+        /* ---------- Troca de versão: branca / preta ---------- */
+        var root = document.documentElement;
+        var themeButtons = document.querySelectorAll("[data-set-theme]");
+
+        function setTheme(theme) {
+          root.setAttribute("data-theme", theme);
+          themeButtons.forEach(function (btn) {
+            btn.setAttribute("aria-pressed", btn.getAttribute("data-set-theme") === theme ? "true" : "false");
+          });
+        }
+        themeButtons.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            setTheme(btn.getAttribute("data-set-theme"));
+          });
+        });
+        setTheme("light");
+
+        /* ---------- Busca + filtro por categoria ---------- */
+        var form = document.getElementById("search-form");
+        var input = document.getElementById("service-search");
+        var grid = document.getElementById("services-grid");
+        var empty = document.getElementById("no-results");
+        var status = document.getElementById("results-status");
+        var chips = document.querySelectorAll(".cat-chip");
+        if (!input || !grid) return;
+
+        var cards = Array.prototype.slice.call(grid.querySelectorAll(".service"));
+        var servicesSection = document.getElementById("servicos");
+        var activeFilter = "todos";
+        var scrolledForQuery = false;
+        var debounceTimer = null;
+
+        function normalize(text) {
+          return text.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+        }
+
+        /* Índice de busca calculado uma vez, em vez de reler e normalizar
+           o DOM a cada tecla digitada. */
+        var searchIndex = cards.map(function (card) {
+          var title = card.querySelector("h3");
+          return normalize((card.getAttribute("data-name") || "") + " " + (title ? title.textContent : ""));
+        });
+
+        function applyFilters(shouldScroll) {
+          var query = normalize(input.value.trim());
+          var visible = 0;
+          cards.forEach(function (card, i) {
+            var matchSearch = !query || searchIndex[i].indexOf(query) !== -1;
+            var matchCat = activeFilter === "todos" || card.getAttribute("data-category") === activeFilter;
+            var match = matchSearch && matchCat;
+            card.hidden = !match;
+            if (match) visible++;
+          });
+          empty.classList.toggle("show", visible === 0);
+          if (status) {
+            status.textContent = visible === 0
+              ? "Nenhum serviço encontrado."
+              : visible + (visible === 1 ? " serviço encontrado." : " serviços encontrados.");
+          }
+          /* Rola até os serviços só na primeira tecla da busca, não a cada letra. */
+          if (shouldScroll && query && !scrolledForQuery && servicesSection) {
+            servicesSection.scrollIntoView({ block: "start" });
+          }
+          if (query) scrolledForQuery = true;
+          if (!query) scrolledForQuery = false;
+        }
+
+        if (form) {
+          form.addEventListener("submit", function (event) {
+            event.preventDefault();
+            applyFilters(true);
+          });
+        }
+        input.addEventListener("input", function () {
+          window.clearTimeout(debounceTimer);
+          debounceTimer = window.setTimeout(function () {
+            applyFilters(true);
+          }, 120);
+        });
+        chips.forEach(function (chip) {
+          chip.addEventListener("click", function () {
+            activeFilter = chip.getAttribute("data-filter");
+            chips.forEach(function (c) {
+              c.setAttribute("aria-pressed", c === chip ? "true" : "false");
+            });
+            applyFilters(false);
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>
